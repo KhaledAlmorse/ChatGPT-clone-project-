@@ -1,0 +1,30 @@
+{
+  "name": "chatgpt-clone-node-html-localstorage",
+  "version": "1.0.0",
+  "description": "ChatGPT Clone lab project using Node.js, Express, vanilla JS, LocalStorage, and Playwright",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "openai",
+    "playwright",
+    "localstorage",
+    "chat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^2.0.2",
+    "openai": "^4.79.0",
+    "playwright": "^1.48.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
